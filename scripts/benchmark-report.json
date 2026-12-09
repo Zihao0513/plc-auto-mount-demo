@@ -1,0 +1,211 @@
+{
+  "generatedAt": "2026-12-09T16:07:00.727Z",
+  "note": "虚构演示数据，仅用于展示评测方法论；指标口径见 scripts/benchmark.mjs 注释",
+  "evalSet": {
+    "contents": [
+      "C025",
+      "C026",
+      "C027",
+      "C028",
+      "C029",
+      "C030"
+    ],
+    "behaviors": [
+      "U021",
+      "U022",
+      "U023",
+      "U024",
+      "U025"
+    ]
+  },
+  "baseline": {
+    "content": {
+      "rows": [
+        {
+          "id": "C025",
+          "pred": "星驰汽车/星驰 S7/新车",
+          "truth": "星驰汽车/星驰 S7/新车",
+          "brandOk": true,
+          "seriesOk": true,
+          "condOk": true,
+          "allOk": true,
+          "conflict": "否"
+        },
+        {
+          "id": "C026",
+          "pred": "云途汽车/云途 L6/二手车",
+          "truth": "云途汽车/云途 L6/二手车",
+          "brandOk": true,
+          "seriesOk": true,
+          "condOk": true,
+          "allOk": true,
+          "conflict": "否"
+        },
+        {
+          "id": "C027",
+          "pred": "星驰汽车/星驰 S3/新车",
+          "truth": "星驰汽车/星驰 S7/新车",
+          "brandOk": true,
+          "seriesOk": false,
+          "condOk": true,
+          "allOk": false,
+          "conflict": "否"
+        },
+        {
+          "id": "C028",
+          "pred": "UNKNOWN/UNKNOWN/新车",
+          "truth": "星驰汽车/星驰 S7/新车",
+          "brandOk": false,
+          "seriesOk": false,
+          "condOk": true,
+          "allOk": false,
+          "conflict": "否"
+        },
+        {
+          "id": "C029",
+          "pred": "云途汽车/云途 L9/二手车",
+          "truth": "云途汽车/云途 L9/二手车",
+          "brandOk": true,
+          "seriesOk": true,
+          "condOk": true,
+          "allOk": true,
+          "conflict": "是"
+        },
+        {
+          "id": "C030",
+          "pred": "UNKNOWN/UNKNOWN/二手车",
+          "truth": "UNKNOWN/UNKNOWN/二手车",
+          "brandOk": true,
+          "seriesOk": true,
+          "condOk": true,
+          "allOk": true,
+          "conflict": "否"
+        }
+      ],
+      "total": 6,
+      "brandAcc": 83.3,
+      "seriesAcc": 66.7,
+      "conditionAcc": 100,
+      "exactAcc": 66.7
+    },
+    "behavior": {
+      "rows": [
+        {
+          "id": "U021",
+          "score": 34,
+          "pred": "低",
+          "truth": "低",
+          "levelOk": true,
+          "mountOk": true
+        },
+        {
+          "id": "U022",
+          "score": 35,
+          "pred": "中",
+          "truth": "中",
+          "levelOk": true,
+          "mountOk": true
+        },
+        {
+          "id": "U023",
+          "score": 36,
+          "pred": "中",
+          "truth": "中",
+          "levelOk": true,
+          "mountOk": true
+        },
+        {
+          "id": "U024",
+          "score": 59,
+          "pred": "中",
+          "truth": "高",
+          "levelOk": false,
+          "mountOk": false
+        },
+        {
+          "id": "U025",
+          "score": 60,
+          "pred": "高",
+          "truth": "高",
+          "levelOk": true,
+          "mountOk": true
+        }
+      ],
+      "total": 5,
+      "levelAcc": 80,
+      "mountAcc": 80
+    }
+  },
+  "proposed": {
+    "change": "把标准品牌+车系本身纳入别名库（解决标准名直呼 UNKNOWN）",
+    "content": {
+      "rows": [
+        {
+          "id": "C025",
+          "pred": "星驰汽车/星驰 S7/新车",
+          "truth": "星驰汽车/星驰 S7/新车",
+          "brandOk": true,
+          "seriesOk": true,
+          "condOk": true,
+          "allOk": true,
+          "conflict": "否"
+        },
+        {
+          "id": "C026",
+          "pred": "云途汽车/云途 L6/二手车",
+          "truth": "云途汽车/云途 L6/二手车",
+          "brandOk": true,
+          "seriesOk": true,
+          "condOk": true,
+          "allOk": true,
+          "conflict": "否"
+        },
+        {
+          "id": "C027",
+          "pred": "星驰汽车/星驰 S3/新车",
+          "truth": "星驰汽车/星驰 S7/新车",
+          "brandOk": true,
+          "seriesOk": false,
+          "condOk": true,
+          "allOk": false,
+          "conflict": "否"
+        },
+        {
+          "id": "C028",
+          "pred": "星驰汽车/星驰 S7/新车",
+          "truth": "星驰汽车/星驰 S7/新车",
+          "brandOk": true,
+          "seriesOk": true,
+          "condOk": true,
+          "allOk": true,
+          "conflict": "否"
+        },
+        {
+          "id": "C029",
+          "pred": "云途汽车/云途 L9/二手车",
+          "truth": "云途汽车/云途 L9/二手车",
+          "brandOk": true,
+          "seriesOk": true,
+          "condOk": true,
+          "allOk": true,
+          "conflict": "是"
+        },
+        {
+          "id": "C030",
+          "pred": "UNKNOWN/UNKNOWN/二手车",
+          "truth": "UNKNOWN/UNKNOWN/二手车",
+          "brandOk": true,
+          "seriesOk": true,
+          "condOk": true,
+          "allOk": true,
+          "conflict": "否"
+        }
+      ],
+      "total": 6,
+      "brandAcc": 100,
+      "seriesAcc": 83.3,
+      "conditionAcc": 100,
+      "exactAcc": 83.3
+    }
+  }
+}

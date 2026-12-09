@@ -1,8 +1,10 @@
 <script setup>
 import { ref, computed } from 'vue'
-import behaviors from '../data/behaviors.json'
+import allBehaviors from '../data/behaviors.json'
 import { scoreIntent } from '../engine/ruleEngine'
 
+// 评测集（eval_only）只用于离线评测，不进演示下拉框
+const behaviors = allBehaviors.filter(b => !b.eval_only)
 const selectedId = ref(behaviors[0].id)
 const result = ref(null)
 const selected = computed(() => behaviors.find(b => b.id === selectedId.value))
@@ -25,7 +27,7 @@ function judge() { return result.value?.level === '高' ? '挂载 PLC' : '不挂
       <div class="card">
         <p class="card-title">① 选择用户</p>
         <label class="field">
-          <span>用户行为样本（10 条）：</span>
+          <span>用户行为样本（{{ behaviors.length }} 条）：</span>
           <select v-model="selectedId" @change="result = null">
             <option v-for="b in behaviors" :key="b.id" :value="b.id">{{ b.id }} · 真值意向 {{ b.true_intent }}</option>
           </select>

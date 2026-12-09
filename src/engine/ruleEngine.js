@@ -5,8 +5,8 @@
  * 真实项目里这里会换成模型 API / 大模型调用，但「输入契约 → 处理 → 输出契约」
  * 以及「置信度、证据回显、降级逻辑」这些产品设计是不变的，这正是 AI PM 的价值。
  */
-import standards from '../data/standards.json'
-import aliases from '../data/aliases.json'
+import standards from '../data/standards.json' with { type: 'json' }
+import aliases from '../data/aliases.json' with { type: 'json' }
 
 // 不同别称类型的置信度（谐音/缩写更容易误判，刻意做区分）
 const TYPE_CONFIDENCE = {

@@ -1,7 +1,10 @@
 <script setup>
 import { ref, computed } from 'vue'
-import contents from '../data/contents.json'
+import allContents from '../data/contents.json'
 import { buildLead } from '../engine/ruleEngine'
+
+// 评测集不进演示下拉框
+const contents = allContents.filter(c => !c.eval_only)
 
 const phone = ref('138****5678')
 const city = ref('杭州')

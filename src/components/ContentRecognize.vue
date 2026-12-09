@@ -1,8 +1,10 @@
 <script setup>
 import { ref, computed } from 'vue'
-import contents from '../data/contents.json'
+import allContents from '../data/contents.json'
 import { extractContent } from '../engine/ruleEngine'
 
+// 评测集（eval_only）只用于离线评测，不进演示下拉框
+const contents = allContents.filter(c => !c.eval_only)
 const selectedId = ref(contents[0].id)
 const result = ref(null)
 
@@ -39,7 +41,7 @@ function escapeRe(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') }
       <div class="card">
         <p class="card-title">① 选择一条内容</p>
         <label class="field">
-          <span>内容样本（12 条，末尾两条是冲突样本）：</span>
+          <span>内容样本（{{ contents.length }} 条，末尾两条是冲突样本）：</span>
           <select v-model="selectedId" @change="result = null">
             <option v-for="c in contents" :key="c.id" :value="c.id">
               {{ c.id }} · {{ c.title }}

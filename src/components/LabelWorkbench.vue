@@ -1,10 +1,11 @@
 <script setup>
 import { ref, computed } from 'vue'
-import contents from '../data/contents.json'
+import allContents from '../data/contents.json'
 import { extractContent } from '../engine/ruleEngine'
 
-// 待标样本：取内容样本，跳过已标记的冲突样本之外的部分
-const queue = ref(contents.map(c => ({ ...c, status: '待标' })))
+// 评测集不进标注队列；待标样本取演示内容样本
+const demoContents = allContents.filter(c => !c.eval_only)
+const queue = ref(demoContents.map(c => ({ ...c, status: '待标' })))
 const currentId = ref(queue.value[0].id)
 const current = computed(() => queue.value.find(q => q.id === currentId.value))
 
