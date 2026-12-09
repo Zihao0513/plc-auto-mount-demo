@@ -1,0 +1,71 @@
+[
+  {
+    "brand_id": "B01",
+    "brand": "星驰汽车",
+    "series": [
+      { "series_id": "S0101", "series": "星驰 S3", "condition": "新车" },
+      { "series_id": "S0102", "series": "星驰 S7", "condition": "新车" },
+      { "series_id": "S0103", "series": "星驰 M9", "condition": "二手车" }
+    ]
+  },
+  {
+    "brand_id": "B02",
+    "brand": "曜石汽车",
+    "series": [
+      { "series_id": "S0201", "series": "曜石 A1", "condition": "新车" },
+      { "series_id": "S0202", "series": "曜石 A5", "condition": "新车" },
+      { "series_id": "S0203", "series": "曜石 Q3", "condition": "二手车" }
+    ]
+  },
+  {
+    "brand_id": "B03",
+    "brand": "云途汽车",
+    "series": [
+      { "series_id": "S0301", "series": "云途 L6", "condition": "新车" },
+      { "series_id": "S0302", "series": "云途 L9", "condition": "新车" }
+    ]
+  },
+  {
+    "brand_id": "B04",
+    "brand": "极昼汽车",
+    "series": [
+      { "series_id": "S0401", "series": "极昼 R1", "condition": "新车" },
+      { "series_id": "S0402", "series": "极昼 R7", "condition": "二手车" },
+      { "series_id": "S0403", "series": "极昼 X5", "condition": "二手车" }
+    ]
+  },
+  {
+    "brand_id": "B05",
+    "brand": "凌云汽车",
+    "series": [
+      { "series_id": "S0501", "series": "凌云 T2", "condition": "新车" },
+      { "series_id": "S0502", "series": "凌云 T8", "condition": "二手车" }
+    ]
+  },
+  {
+    "brand_id": "B06",
+    "brand": "沐辰汽车",
+    "series": [
+      { "series_id": "S0601", "series": "沐辰 C1", "condition": "新车" },
+      { "series_id": "S0602", "series": "沐辰 C5", "condition": "新车" },
+      { "series_id": "S0603", "series": "沐辰 V7", "condition": "二手车" }
+    ]
+  },
+  {
+    "brand_id": "B07",
+    "brand": "拓界汽车",
+    "series": [
+      { "series_id": "S0701", "series": "拓界 G3", "condition": "新车" },
+      { "series_id": "S0702", "series": "拓界 G6", "condition": "二手车" }
+    ]
+  },
+  {
+    "brand_id": "B08",
+    "brand": "智澜汽车",
+    "series": [
+      { "series_id": "S0801", "series": "智澜 E1", "condition": "新车" },
+      { "series_id": "S0802", "series": "智澜 E8", "condition": "新车" },
+      { "series_id": "S0803", "series": "智澜 S9", "condition": "二手车" }
+    ]
+  }
+]

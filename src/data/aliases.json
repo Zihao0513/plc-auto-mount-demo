@@ -1,0 +1,22 @@
+[
+  { "alias": "星星S7", "target_brand": "星驰汽车", "target_series": "星驰 S7", "type": "昵称", "source": "口播ASR" },
+  { "alias": "小驰S7", "target_brand": "星驰汽车", "target_series": "星驰 S7", "type": "昵称", "source": "评论文本" },
+  { "alias": "XC-S7", "target_brand": "星驰汽车", "target_series": "星驰 S7", "type": "英文缩写", "source": "画面OCR" },
+  { "alias": "星驰S柒", "target_brand": "星驰汽车", "target_series": "星驰 S7", "type": "错别字", "source": "口播ASR" },
+  { "alias": "毛豆S7", "target_brand": "星驰汽车", "target_series": "星驰 S7", "type": "谐音", "source": "评论文本" },
+  { "alias": "XC3", "target_brand": "星驰汽车", "target_series": "星驰 S3", "type": "英文缩写", "source": "画面OCR" },
+  { "alias": "小驰", "target_brand": "星驰汽车", "target_series": "星驰 S3", "type": "昵称", "source": "评论文本" },
+  { "alias": "星驰M玖", "target_brand": "星驰汽车", "target_series": "星驰 M9", "type": "谐音", "source": "口播ASR" },
+  { "alias": "曜石A幺", "target_brand": "曜石汽车", "target_series": "曜石 A1", "type": "谐音", "source": "口播ASR" },
+  { "alias": "YS-A1", "target_brand": "曜石汽车", "target_series": "曜石 A1", "type": "英文缩写", "source": "画面OCR" },
+  { "alias": "小曜", "target_brand": "曜石汽车", "target_series": "曜石 A5", "type": "昵称", "source": "评论文本" },
+  { "alias": "曜石Q三", "target_brand": "曜石汽车", "target_series": "曜石 Q3", "type": "谐音", "source": "口播ASR" },
+  { "alias": "云L6", "target_brand": "云途汽车", "target_series": "云途 L6", "type": "缩写", "source": "画面OCR" },
+  { "alias": "云途L陆", "target_brand": "云途汽车", "target_series": "云途 L6", "type": "谐音", "source": "口播ASR" },
+  { "alias": "大云L9", "target_brand": "云途汽车", "target_series": "云途 L9", "type": "昵称", "source": "评论文本" },
+  { "alias": "极昼R幺", "target_brand": "极昼汽车", "target_series": "极昼 R1", "type": "谐音", "source": "口播ASR" },
+  { "alias": "JZ-R7", "target_brand": "极昼汽车", "target_series": "极昼 R7", "type": "英文缩写", "source": "画面OCR" },
+  { "alias": "凌云T二", "target_brand": "凌云汽车", "target_series": "凌云 T2", "type": "谐音", "source": "口播ASR" },
+  { "alias": "沐辰C五", "target_brand": "沐辰汽车", "target_series": "沐辰 C5", "type": "谐音", "source": "口播ASR" },
+  { "alias": "拓界G三", "target_brand": "拓界汽车", "target_series": "拓界 G3", "type": "谐音", "source": "口播ASR" }
+]

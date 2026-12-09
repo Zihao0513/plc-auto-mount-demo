@@ -1,0 +1,11 @@
+node_modules
+dist
+.DS_Store
+*.local
+.vscode/*
+!.vscode/extensions.json
+npm-debug.log*
+
+# 本地操作清单（不入库）
+建库操作清单.md
+push-to-github.bat

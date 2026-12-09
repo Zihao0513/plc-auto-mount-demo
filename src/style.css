@@ -1,0 +1,113 @@
+:root {
+  --blue: #185FA5;
+  --blue-light: #E6F1FB;
+  --ink: #2C2C2A;
+  --muted: #5F5E5A;
+  --line: #D3D1C7;
+  --bg: #F7F7F4;
+  --green: #0F6E56;
+  --green-light: #E1F5EE;
+  --amber: #BA7517;
+  --amber-light: #FAEEDA;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.app { min-height: 100vh; display: flex; flex-direction: column; }
+
+.header { background: #fff; border-bottom: 1px solid var(--line); }
+.header-inner {
+  max-width: 1040px; margin: 0 auto; padding: 18px 24px;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+}
+.brand { display: flex; align-items: center; gap: 14px; }
+.brand-mark {
+  width: 48px; height: 48px; border-radius: 12px; background: var(--blue);
+  color: #fff; font-weight: 500; font-size: 15px;
+  display: flex; align-items: center; justify-content: center;
+}
+.brand h1 { margin: 0; font-size: 18px; font-weight: 500; }
+.brand p { margin: 2px 0 0; color: var(--muted); font-size: 12px; }
+.header-badge {
+  background: var(--blue-light); color: var(--blue); padding: 6px 12px;
+  border-radius: 999px; font-size: 12px; white-space: nowrap;
+}
+
+.tabs { background: #fff; border-bottom: 1px solid var(--line); }
+.tabs > .tab {
+  max-width: 1040px;
+}
+.tabs {
+  display: flex; justify-content: center; gap: 4px; padding: 0 24px;
+}
+.tab {
+  appearance: none; border: none; background: transparent; cursor: pointer;
+  padding: 14px 18px 12px; border-bottom: 2px solid transparent;
+  display: flex; flex-direction: column; align-items: center; gap: 2px;
+  color: var(--muted); font-family: inherit;
+}
+.tab:hover { color: var(--blue); }
+.tab.active { color: var(--blue); border-bottom-color: var(--blue); }
+.tab-label { font-size: 14px; font-weight: 500; }
+.tab-sub { font-size: 11px; opacity: .8; }
+
+.main { flex: 1; width: 100%; max-width: 1040px; margin: 0 auto; padding: 28px 24px 40px; }
+
+.footer {
+  text-align: center; color: var(--muted); font-size: 12px;
+  padding: 16px 24px; border-top: 1px solid var(--line); background: #fff;
+}
+
+.page-head { margin-bottom: 20px; }
+.page-head h2 { margin: 0 0 4px; font-size: 17px; font-weight: 500; }
+.page-head p { margin: 0; color: var(--muted); font-size: 13px; }
+
+.card {
+  background: #fff; border: 1px solid var(--line); border-radius: 12px;
+  padding: 20px; margin-bottom: 16px;
+}
+.card-title { font-size: 14px; font-weight: 500; margin: 0 0 12px; }
+.muted { color: var(--muted); }
+.hint {
+  background: var(--amber-light); border: 1px solid #FAC775; border-radius: 8px;
+  padding: 10px 14px; font-size: 12px; color: #633806;
+}
+.hint.green { background: var(--green-light); border-color: #9FE1CB; color: #085041; }
+
+.btn {
+  appearance: none; border: none; cursor: pointer; font-family: inherit;
+  background: var(--blue); color: #fff; padding: 9px 18px; border-radius: 8px;
+  font-size: 13px; font-weight: 500;
+}
+.btn:hover { opacity: .9; }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+.btn.ghost { background: #fff; color: var(--blue); border: 1px solid var(--blue); }
+
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 760px) { .grid-2 { grid-template-columns: 1fr; } }
+
+label.field { display: block; margin-bottom: 12px; font-size: 13px; }
+label.field > span { display: block; margin-bottom: 4px; color: var(--muted); }
+input, select {
+  width: 100%; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px;
+  font-family: inherit; font-size: 13px; background: #fff; color: var(--ink);
+}
+
+.placeholder {
+  border: 1px dashed var(--line); border-radius: 12px; padding: 40px 20px;
+  text-align: center; color: var(--muted); background: #fff;
+}
+.placeholder strong { display: block; color: var(--ink); font-size: 15px; font-weight: 500; margin-bottom: 6px; }
+.placeholder code {
+  background: var(--bg); padding: 2px 6px; border-radius: 4px;
+  font-size: 12px; color: var(--blue);
+}

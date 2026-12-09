@@ -1,0 +1,52 @@
+[
+  {
+    "id": "U001",
+    "signals": { "watch_ratio": 0.94, "comment_intent": true, "search_words": ["落地价", "星驰 S7 优惠"], "repeat_view": 4, "profile_tag": "汽车兴趣" },
+    "true_intent": "高"
+  },
+  {
+    "id": "U002",
+    "signals": { "watch_ratio": 0.88, "comment_intent": true, "search_words": ["曜石 A5 价格"], "repeat_view": 3, "profile_tag": "汽车兴趣" },
+    "true_intent": "高"
+  },
+  {
+    "id": "U003",
+    "signals": { "watch_ratio": 0.91, "comment_intent": false, "search_words": ["二手车检测", "云途 L6"], "repeat_view": 5, "profile_tag": "购车意向" },
+    "true_intent": "高"
+  },
+  {
+    "id": "U004",
+    "signals": { "watch_ratio": 0.82, "comment_intent": true, "search_words": ["试驾预约"], "repeat_view": 2, "profile_tag": "汽车兴趣" },
+    "true_intent": "高"
+  },
+  {
+    "id": "U005",
+    "signals": { "watch_ratio": 0.62, "comment_intent": false, "search_words": ["油耗"], "repeat_view": 2, "profile_tag": "汽车兴趣" },
+    "true_intent": "中"
+  },
+  {
+    "id": "U006",
+    "signals": { "watch_ratio": 0.55, "comment_intent": true, "search_words": ["配置对比"], "repeat_view": 1, "profile_tag": "泛兴趣" },
+    "true_intent": "中"
+  },
+  {
+    "id": "U007",
+    "signals": { "watch_ratio": 0.68, "comment_intent": false, "search_words": ["极昼 R1 参数"], "repeat_view": 1, "profile_tag": "汽车兴趣" },
+    "true_intent": "中"
+  },
+  {
+    "id": "U008",
+    "signals": { "watch_ratio": 0.21, "comment_intent": false, "search_words": [], "repeat_view": 0, "profile_tag": "泛兴趣" },
+    "true_intent": "低"
+  },
+  {
+    "id": "U009",
+    "signals": { "watch_ratio": 0.15, "comment_intent": false, "search_words": ["搞笑视频"], "repeat_view": 0, "profile_tag": "泛兴趣" },
+    "true_intent": "低"
+  },
+  {
+    "id": "U010",
+    "signals": { "watch_ratio": 0.33, "comment_intent": false, "search_words": [], "repeat_view": 1, "profile_tag": "泛兴趣" },
+    "true_intent": "低"
+  }
+]
